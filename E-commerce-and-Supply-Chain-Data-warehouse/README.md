@@ -104,8 +104,7 @@ psql -h localhost -U postgres -d starforge_dw -f sql/all_scripts_combined.sql
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/YourName/ecommerce-warehouse.git
-cd ecommerce-warehouse
+git clone 
 ```
 
 ### 2. (Optional) Generate Synthetic Data

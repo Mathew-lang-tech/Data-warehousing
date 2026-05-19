@@ -1,0 +1,6 @@
+warehouse_key,synthetic_warehouse_id,warehouse_name,warehouse_location,capacity,effective_start_date,effective_end_date,is_current
+1,1,Warehouse_1,Rio de Janeiro - RJ,8825,2026-05-18,,t
+2,2,Warehouse_2,Belo Horizonte - MG,16876,2026-05-18,,t
+3,3,Warehouse_3,Porto Alegre - RS,14401,2026-05-18,,t
+4,4,Warehouse_4,Sao Paulo - SP,6338,2026-05-18,,t
+5,5,Warehouse_5,Salvador - BA,9443,2026-05-18,,t
